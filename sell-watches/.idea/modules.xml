@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/sell-watch/sell-watch.iml" filepath="$PROJECT_DIR$/sell-watch/sell-watch.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/website_ban_dong_ho_chinh_hang-main.iml" filepath="$PROJECT_DIR$/.idea/website_ban_dong_ho_chinh_hang-main.iml" />
+    </modules>
+  </component>
+</project>
